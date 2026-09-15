@@ -8,19 +8,28 @@
   --line:#e6e6e6;
   --accent:#666666;
   --bio:#484848;
-  --reading:Georgia,"Times New Roman",serif;
-  --ui:system-ui,-apple-system,"Segoe UI",sans-serif
+  --reading:"Playpen Sans",system-ui,sans-serif;
+  --ui:"Playpen Sans",system-ui,sans-serif
 }
 
 :root[data-theme="dark"] {
   color-scheme:dark;
-  --bg:#181818;
-  --surface:#242424;
-  --text:#ededed;
-  --muted:#b0b0b0;
-  --line:#3b3b3b;
-  --accent:#c5c5c5;
-  --bio:#cccccc
+  /* Previous slate blue palette:
+  --bg:#26313b;
+  --surface:#303e49;
+  --text:#c5cfd5;
+  --muted:#a4b4bf;
+  --line:#465865;
+  --accent:#8fc9bc;
+  --bio:#b5c3cb;
+  */
+  --bg:#1e1e1e;
+  --surface:#252526;
+  --text:#d4d4d4;
+  --muted:#a6a6a6;
+  --line:#3c3c3c;
+  --accent:#9cdcfe;
+  --bio:#bdbdbd
 }
 
 .theme-toggle {
@@ -216,6 +225,9 @@ nav a[aria-current] {
 }
 
 main {
+  --reading:"Roboto",system-ui,sans-serif;
+  --ui:"Roboto",system-ui,sans-serif;
+  font-family:var(--ui);
   min-width:0;
   max-width:43rem
 }
@@ -230,7 +242,7 @@ main {
 }
 
 .profile img {
-  border-radius:50%;
+  border-radius:8px;
   object-fit:cover;
   display:block;
   margin-inline:auto
@@ -385,6 +397,29 @@ hr {
   padding:1.75rem 0;
   border-bottom:1px solid var(--line)
 }
+
+.pinned-article-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));
+  gap:1rem
+}
+
+.pinned-article-card {
+  display:flex;
+  flex-direction:column;
+  padding:1.25rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:8px;
+  font:1rem/1.6 var(--ui)
+}
+
+.pinned-article-card h4 { margin:.5rem 0 .75rem; font-size:1.15rem; }
+.pinned-article-card h4 a { color:var(--text); text-decoration:none; }
+.pinned-article-card h4 a:hover { text-decoration:underline; }
+.prose .pinned-article-card p { color:var(--muted); margin:0 0 1rem; }
+.pinned-article-card .read-link { margin-top:auto; }
+.pinned-article-card a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
 
 /* .article-preview:first-child {
   border-top:1px solid var(--line)
@@ -576,8 +611,8 @@ nav {
 }
 
 .profile img {
-  width:112px;
-  height:112px
+  width:128px;
+  height:128px
 }
 
 .profile .profile-name {

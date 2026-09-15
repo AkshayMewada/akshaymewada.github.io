@@ -15,6 +15,10 @@ My work includes **Generative AI, Machine Learning, Document AI, Recommendation 
 
 ---
 
+{% include pinned-articles.html %}
+
+---
+
 {% include n-queens.html %}
 
 

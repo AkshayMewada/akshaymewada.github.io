@@ -1,0 +1,16 @@
+{% assign pinned_posts = site.posts | where: 'pinned', true | sort: 'pin_order' %}
+{% if pinned_posts.size > 0 %}
+<section class="pinned-articles" aria-labelledby="pinned-articles-heading">
+  <h3 id="pinned-articles-heading">Pinned Articles</h3>
+  <div class="pinned-article-grid">
+    {% for post in pinned_posts %}
+    <article class="pinned-article-card">
+      <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      <h4><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h4>
+      <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}</p>
+      <a class="read-link" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title | escape }}">Read article <span aria-hidden="true">↗</span></a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

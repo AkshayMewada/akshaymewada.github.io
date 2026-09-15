@@ -2,6 +2,8 @@
 layout: post
 title: "Simple Chatbot Using RandomForest"
 date: 2019-11-05
+pinned: true
+pin_order: 2
 medium_url: "https://akshaymewada.medium.com/simple-chatbot-using-randoforest-3106ea2b523e"
 excerpt: "Chatbots are an important part of the industry. Approx 80% of customer services will be handled by chatbots in 2020."
 tags: ["machine learning","chatbot","randomforest","python"]

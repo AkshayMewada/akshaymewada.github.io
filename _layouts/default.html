@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8">
@@ -8,6 +8,9 @@
   <meta name="description"
     content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
@@ -56,7 +59,7 @@
   </header>
   <div class="site-grid">
     <aside class="profile" aria-label="Author profile">
-      <img src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="88" height="88">
+      <img src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name | escape }}" width="128" height="128">
       <p class="profile-name">{{ site.author.name | escape }}</p>
       <p class="bio-title">{{ site.author.bio | escape }}</p>
       <p class="bio-subtitle">{{ site.author.bio-ext | escape }}</p>

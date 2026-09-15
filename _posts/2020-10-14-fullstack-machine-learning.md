@@ -1,6 +1,8 @@
 ---
 title: 'Full Stack Machine Learning'
 date: 2020-10-14
+pinned: true
+pin_order: 1
 permalink: /posts/2020/08/fullstack-machine-learning
 tags:
   - machine learning
