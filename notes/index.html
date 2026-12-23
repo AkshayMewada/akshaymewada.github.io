@@ -1,0 +1,26 @@
+---
+layout: page
+title: Notes
+eyebrow: Ideas, experiments & lessons
+permalink: /notes/
+---
+<!-- <p class="intro">Notes about things I learn along the way, organized by topic.</p> -->
+<!-- <h2>Topics</h2> -->
+{% assign topics = site.pages | where: 'layout', 'note-topic' | sort: 'title' %}
+{% if topics.size > 0 %}
+<ul class="topic-list" aria-label="Note topics" role="list">
+  {% for topic in topics %}
+  <li>
+    <a class="topic-link" href="{{ topic.url | relative_url }}">
+      <span class="topic-details">
+        <span class="topic-title">{{ topic.title | escape }}</span>
+        {% if topic.description %}<span class="topic-description">{{ topic.description | escape }}</span>{% endif %}
+      </span>
+      <span class="topic-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>New topics are on the way.</p>
+{% endif %}

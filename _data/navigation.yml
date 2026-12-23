@@ -3,9 +3,7 @@
 - title: Posts
   url: /posts/
 - title: Notes
-  children:
-    - title: Text Searches
-      url: /posts/text-search/
+  url: /notes/
 - title: Play
   url: /play/
 - title: Resume

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text Searches · Akshay Mewada</title>
+  <meta name="description"
+    content="Software, AI, and the things I learn along the way.">
+  <link rel="canonical" href="http://localhost:4000/notes/text-searches/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="/assets/js/theme.js"></script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Akshay Mewada" />
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/">Akshay Mewada<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main navigation">
+        
+        
+        <a href="/" >About</a>
+        
+        
+        
+        <a href="/posts/" >Posts</a>
+        
+        
+        
+        <a href="/notes/"  aria-current="page" >Notes</a>
+        
+        
+        
+        <a href="/play/" >Play</a>
+        
+        
+        
+        <a href="/files/resume.pdf" >Resume</a>
+        
+        
+      </nav>
+      <div class="header-tools">
+      <div class="site-search" role="search" data-index="/search.json">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="site-search-input" type="search" aria-label="Search posts, notes, topics, labs, and games" placeholder="Search…" autocomplete="off" aria-controls="site-search-results">
+        <div class="search-panel" hidden>
+          <p class="search-status" role="status" aria-live="polite"></p>
+          <ul id="site-search-results"></ul>
+        </div>
+      </div>
+      <button class="theme-toggle" type="button" role="switch" aria-label="Night mode" aria-checked="false" title="Toggle night mode" hidden>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+      </button>
+      </div>
+    </div>
+  </header>
+  <div class="site-grid">
+    <aside class="profile" aria-label="Author profile">
+      <img src="/assets/images/profile.jpg" alt="Akshay Mewada" width="128" height="128">
+      <p class="profile-name">Akshay Mewada</p>
+      <p class="bio-title">Software Engineer</p>
+      <p class="bio-subtitle">Automate When It Makes Sense</p>
+      <!-- <p class="location">Mumbai, India</p> -->
+      <ul class="profile-links" aria-label="Social profiles">
+  <li><a href="https://github.com/AkshayMewada"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <path
+        d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.6-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z" />
+    
+</svg><span>GitHub</span></a></li><li><a href="https://www.linkedin.com/in/akshaymewada"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <rect x="1" y="1" width="22" height="22" rx="3" />
+    <g fill="var(--bg)">
+        <circle cx="6.5" cy="6.5" r="1.5" />
+        <path
+            d="M5 10h3v9H5zM10 10h3v1.2c.8-1.1 1.8-1.5 3-1.5 2.6 0 3.5 1.7 3.5 4.2V19h-3v-4.5c0-1.3-.3-2.2-1.6-2.2s-1.9.9-1.9 2.2V19h-3z" />
+    </g>
+    
+</svg><span>LinkedIn</span></a></li><li><a href="https://akshaymewada.medium.com/"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <ellipse cx="6.5" cy="12" rx="6" ry="6" />
+    <ellipse cx="17" cy="12" rx="3" ry="5.7" />
+    <ellipse cx="22" cy="12" rx="1" ry="5.1" />
+    
+</svg><span>Medium</span></a></li><li><a href="https://twitter.com/akshaymewada7"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <path
+        d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.5 5.4 22H2.2l8.3-9.5L.8 2h6.5l5.8 7.1L18.9 2ZM17.9 20h1.7L6.3 4H4.5z" />
+    
+</svg><span>X / Twitter</span></a></li>
+</ul>
+    </aside>
+    <main id="content" tabindex="-1"><article>
+  <a class="back-link" href="/notes/">← All topics</a>
+  <header class="post-header">
+    <p class="eyebrow">Notes · Text Search</p>
+    <h1>Text Searches</h1>
+  </header>
+  <div class="prose"><p>These notes explore text search from basic word matching to generating answers from retrieved information. Follow the roadmap below as I add notes for each stage.</p>
+
+<h2 id="learning-roadmap">Learning roadmap</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Stage</th>
+      <th style="text-align: left">Focus</th>
+      <th style="text-align: left">What it does</th>
+      <th style="text-align: left">Techniques</th>
+      <th style="text-align: left">Analogy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong><a href="/notes/text-searches/surface-match/">1. Surface Match</a></strong></td>
+      <td style="text-align: left"><strong>Keyword Location</strong></td>
+      <td style="text-align: left">Finds whether words or phrases exist.</td>
+      <td style="text-align: left">Tokenization, normalization, stemming/lemmatization, exact phrase search, Boolean AND/OR.</td>
+      <td style="text-align: left">A physical index card filing system.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong><a href="/notes/text-searches/weighted-match/">2. Weighted Match</a></strong></td>
+      <td style="text-align: left"><strong>Importance Scoring</strong></td>
+      <td style="text-align: left">Ranks documents by how relevant their matching words are to the query.</td>
+      <td style="text-align: left">TF-IDF, BM25, field weighting (title vs. body).</td>
+      <td style="text-align: left">A librarian prioritizing the most relevant pages.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong><a href="/notes/text-searches/robust-match/">3. Robust Match</a></strong></td>
+      <td style="text-align: left"><strong>Handling Variation</strong></td>
+      <td style="text-align: left">Handles spelling errors and variations in wording, and refines matches using word proximity.</td>
+      <td style="text-align: left">Fuzzy matching (edit distance), query expansion, proximity search.</td>
+      <td style="text-align: left">A knowledgeable editor interpreting an imperfect query.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong><a href="/notes/text-searches/semantic-match/">4. Semantic Match</a></strong></td>
+      <td style="text-align: left"><strong>Related Meaning</strong></td>
+      <td style="text-align: left">Finds related concepts even when the query and document use different words.</td>
+      <td style="text-align: left">Embeddings, vector representations, cosine similarity, nearest-neighbor search.</td>
+      <td style="text-align: left">A librarian recognizing the idea behind your question.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong><a href="/notes/text-searches/synthesis/">5. Synthesis</a></strong></td>
+      <td style="text-align: left"><strong>Grounded Answers</strong></td>
+      <td style="text-align: left">Combines retrieval methods and uses retrieved material to generate an answer.</td>
+      <td style="text-align: left">Hybrid search (keyword + vector), contextual filtering, retrieval-augmented generation (RAG).</td>
+      <td style="text-align: left">A research assistant producing a report from sources.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Each stage builds on the earlier ones. Dates on individual notes are references; the roadmap describes the learning progression.</p>
+</div>
+  <section aria-label="Related notes">
+    <h2>Related notes</h2>
+    <div class="article-list">
+      
+      
+      
+      
+      
+      
+      <article class="article-preview">
+        <time class="meta" datetime="2026-09-18T00:00:00+05:30">Sep 18, 2026</time>
+        <h2><a href="/notes/text-searches/2026-09-18-Wonder-Started-Here-With-Match/">Wonder Started Here With Match</a></h2>
+        <p>Wonder started here, with match.</p>
+        <a class="read-link" href="/notes/text-searches/2026-09-18-Wonder-Started-Here-With-Match/" aria-label="Read Wonder Started Here With Match">Read note <span aria-hidden="true">↗</span></a>
+      </article>
+      
+      
+      
+    </div>
+  </section>
+</article>
+</main>
+  </div>
+  <div class="mobile-social">
+    <ul class="profile-links" aria-label="Social profiles">
+  <li><a href="https://github.com/AkshayMewada"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <path
+        d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.6-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z" />
+    
+</svg><span>GitHub</span></a></li><li><a href="https://www.linkedin.com/in/akshaymewada"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <rect x="1" y="1" width="22" height="22" rx="3" />
+    <g fill="var(--bg)">
+        <circle cx="6.5" cy="6.5" r="1.5" />
+        <path
+            d="M5 10h3v9H5zM10 10h3v1.2c.8-1.1 1.8-1.5 3-1.5 2.6 0 3.5 1.7 3.5 4.2V19h-3v-4.5c0-1.3-.3-2.2-1.6-2.2s-1.9.9-1.9 2.2V19h-3z" />
+    </g>
+    
+</svg><span>LinkedIn</span></a></li><li><a href="https://akshaymewada.medium.com/"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <ellipse cx="6.5" cy="12" rx="6" ry="6" />
+    <ellipse cx="17" cy="12" rx="3" ry="5.7" />
+    <ellipse cx="22" cy="12" rx="1" ry="5.1" />
+    
+</svg><span>Medium</span></a></li><li><a href="https://twitter.com/akshaymewada7"><svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    
+    <path
+        d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.5 5.4 22H2.2l8.3-9.5L.8 2h6.5l5.8 7.1L18.9 2ZM17.9 20h1.7L6.3 4H4.5z" />
+    
+</svg><span>X / Twitter</span></a></li>
+</ul>
+  </div>
+  <footer class="site-footer">© 2026 Akshay Mewada <span>Built with care. Powered
+      by Jekyll.</span></footer>
+  <script src="/assets/js/navigation.js" defer></script>
+  <script src="/assets/js/search.js" defer></script>
+</body>
+
+</html>

@@ -29,10 +29,9 @@ exclude:
   - .bundle
 defaults:
   - scope:
-      path: "notes/text-searches"
+      path: "notes"
     values:
       layout: note
-      note_topic: text-searches
   - scope:
       path: ""
       type: games

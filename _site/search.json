@@ -2,7 +2,11 @@
 
 
 
+
+
   
+    
+    
     
     
     
@@ -23,6 +27,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "Simple Named Entity Recognition using Naive Bayes Classifier",
@@ -35,6 +41,8 @@
   
 
   
+    
+    
     
     
     
@@ -55,6 +63,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "Host Flask and Django Web Application wit windows IIS FastCGI",
@@ -67,6 +77,8 @@
   
 
   
+    
+    
     
     
     
@@ -87,6 +99,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "Data Science Course Has Become “CULT” In India.",
@@ -99,6 +113,8 @@
   
 
   
+    
+    
     
     
     
@@ -119,6 +135,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "The Unseen Ego In Developers",
@@ -131,6 +149,8 @@
   
 
   
+    
+    
     
     
     
@@ -151,6 +171,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "Strategies for NLP Scientists in LLM Wave",
@@ -163,6 +185,8 @@
   
 
   
+    
+    
     
     
     
@@ -183,6 +207,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "Faking It Till They Make It: The Data Science Profile Predicament",
@@ -199,6 +225,8 @@
     
     
     
+    
+    
     ,
     {
       "title": "N-Queens Challenge",
@@ -206,6 +234,42 @@
       "type": "Game",
       "preview": "Place queens on the board so that none can attack each other. Work your way from a 4 × 4 board to an 8 × 8 challenge.",
       "content": ""
+    }
+    
+  
+
+  
+    
+    
+    
+    
+    
+    
+    ,
+    {
+      "title": "Wonder Started Here With Match",
+      "url": "/notes/text-searches/2026-09-18-Wonder-Started-Here-With-Match/",
+      "type": "Note",
+      "preview": "Wonder started here, with match.",
+      "content": "How we look for exact matches in our heads When you need an answer, your brain does a quick “memory check” for something that fits the exact details you’re looking for. What you want How your brain finds it Birthdate of a person You think of the name, then search for that exact name in your memory. When you find a record that says John Smith → 12‑July‑1985, the brain gives you the date. Name of a person You think of a birthdate, then look for that exact date in your memory. The matching record 12‑July‑1985 → John Smith gives you the name. In both cases, the search is looking for a perfect match—no “close enough” or fuzzy answers. If the name isn’t in memory, you can’t get a birthdate; if the date isn’t in memory, you can’t get a name. The same idea in software (exact‑match search) A computer does the exact‑same thing, but with data stored in tables. Example 1 – Find a birthdate by name SELECT birth_date FROM people WHERE name = 'John Smith'; The database looks through the people table for a row whose name column is *exactly “John Smith.” When it finds that row, it returns the birth_date value (e.g., 1985‑07‑12).* Example 2 – Find a name by birthdate SELECT name FROM people WHERE birth_date = '1985-07-12'; Now the database searches for a row whose birth_date column is *exactly 1985‑07‑12. It returns the name value (e.g., “John Smith”).* Key points Feature Human memory Computer database Goal Find an exact match to a known detail Retrieve the row that exactly matches the search criteria Process Quick lookup in mental “records” Query engine scans index or table for an exact value Result The related piece of information (date, name) The column(s) requested in the SELECT statement If no match You can’t answer the question The query returns “no rows” or an empty set So, whether it’s your brain or a database, the “exact match” search is all about finding one specific record that fits the criteria perfectly and then pulling out the information you need."
+    }
+    
+  
+
+  
+    
+    
+    
+    
+    
+    
+    ,
+    {
+      "title": "Text Searches",
+      "url": "/notes/text-searches/",
+      "type": "Topic",
+      "preview": "Notes on finding words, phrases, and relevant documents in text.",
+      "content": "These notes explore text search from basic word matching to generating answers from retrieved information. Follow the roadmap below as I add notes for each stage. Learning roadmap Stage Focus What it does Techniques Analogy 1. Surface Match Keyword Location Finds whether words or phrases exist. Tokenization, normalization, stemming/lemmatization, exact phrase search, Boolean AND/OR. A physical index card filing system. 2. Weighted Match Importance Scoring Ranks documents by how relevant their matching words are to the query. TF-IDF, BM25, field weighting (title vs. body). A librarian prioritizing the most relevant pages. 3. Robust Match Handling Variation Handles spelling errors and variations in wording, and refines matches using word proximity. Fuzzy matching (edit distance), query expansion, proximity search. A knowledgeable editor interpreting an imperfect query. 4. Semantic Match Related Meaning Finds related concepts even when the query and document use different words. Embeddings, vector representations, cosine similarity, nearest-neighbor search. A librarian recognizing the idea behind your question. 5. Synthesis Grounded Answers Combines retrieval methods and uses retrieved material to generate an answer. Hybrid search (keyword + vector), contextual filtering, retrieval-augmented generation (RAG). A research assistant producing a report from sources. Each stage builds on the earlier ones. Dates on individual notes are references; the roadmap describes the learning progression."
     }
     
   

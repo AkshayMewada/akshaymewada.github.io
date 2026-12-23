@@ -4,18 +4,37 @@ A minimal Jekyll template for a personal website with a profile, blog, experienc
 
 The header includes a Night mode toggle. New visitors start in light mode; their selection is saved in browser storage for subsequent visits. Both palettes can be customized in `assets/css/style.css`.
 
-## Text search notes
+## Notes
 
-Add Markdown articles to `notes/text-searches/` with YAML front matter:
+`/notes/` automatically lists topic indexes. Each topic shows its introduction above its related notes. Search includes note titles, note content, and topic introductions.
 
-```yaml
+To add a topic, create `notes/databases/index.md`:
+
+```markdown
 ---
-title: Your article title
-description: A short summary for the listing.
+layout: note-topic
+title: Databases
 ---
+
+My database learning roadmap and introduction.
 ```
 
-The Text Searches page at `/posts/text-search/` automatically lists these articles alphabetically by title. The folder supplies the note layout and topic through `_config.yml`; an optional `permalink` sets a custom article URL.
+Then add `notes/databases/indexing.md`:
+
+```markdown
+---
+title: Database Indexing
+date: 2026-09-19
+---
+
+Write your note here.
+```
+
+No topic entries in `_config.yml` are needed. Notes inherit their layout and find the nearest topic index by folder. Deeper folders can contain their own `index.md` with `layout: note-topic`; otherwise their notes belong to the closest ancestor topic. Topics and notes are listed alphabetically.
+
+Optional note fields include `description`, `tags`, and `permalink`. Dates are only reference metadata: they do not control ordering, URLs, or publication. A date in a filename is not automatically used as the note date.
+
+The existing `notes/text-searches/introduction.md` continues to supply the Text Searches index through its explicit permalink. Its content appears above the notes list.
 
 ## Free license
 

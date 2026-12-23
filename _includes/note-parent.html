@@ -1,0 +1,12 @@
+{%- assign note_parent = nil -%}
+{%- assign parent_length = 0 -%}
+{%- assign topic_pages = site.pages | where: 'layout', 'note-topic' -%}
+{%- for candidate in topic_pages -%}
+  {%- assign folder = candidate.path | remove: candidate.name -%}
+  {%- assign folder_length = folder | size -%}
+  {%- assign prefix = include.document.path | slice: 0, folder_length -%}
+  {%- if prefix == folder and folder_length > parent_length and candidate.path != include.document.path -%}
+    {%- assign note_parent = candidate -%}
+    {%- assign parent_length = folder_length -%}
+  {%- endif -%}
+{%- endfor -%}

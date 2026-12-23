@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>http://localhost:4000/play/n-queens/</loc>
-<lastmod>2026-09-15T18:52:20+05:30</lastmod>
+<lastmod>2026-12-23T12:17:54+05:30</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/posts/simple-chatbot-using-randoforest/</loc>
@@ -53,19 +53,22 @@
 <lastmod>2023-07-25T16:08:56+05:30</lastmod>
 </url>
 <url>
+<loc>http://localhost:4000/notes/text-searches/2026-09-18-Wonder-Started-Here-With-Match/</loc>
+</url>
+<url>
+<loc>http://localhost:4000/notes/</loc>
+</url>
+<url>
 <loc>http://localhost:4000/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/notes/text-searches/introduction/</loc>
+<loc>http://localhost:4000/notes/text-searches/</loc>
 </url>
 <url>
 <loc>http://localhost:4000/play/</loc>
 </url>
 <url>
 <loc>http://localhost:4000/posts/</loc>
-</url>
-<url>
-<loc>http://localhost:4000/posts/text-search/</loc>
 </url>
 <url>
 <loc>http://localhost:4000/files/resume.pdf</loc>

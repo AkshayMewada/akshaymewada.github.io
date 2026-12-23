@@ -4,11 +4,15 @@ permalink: /search.json
 sitemap: false
 ---
 [
-{% assign documents = site.documents %}
+{% assign notes = site.pages | where: 'layout', 'note' %}
+{% assign topics = site.pages | where: 'layout', 'note-topic' %}
+{% assign documents = site.documents | concat: notes | concat: topics %}
 {% assign first = true %}
 {% for document in documents %}
   {% if document.title and document.title != '' and document.url != '/404.html' %}
     {% assign kind = 'Lab' %}
+    {% if document.layout == 'note' %}{% assign kind = 'Note' %}{% endif %}
+    {% if document.layout == 'note-topic' %}{% assign kind = 'Topic' %}{% endif %}
     {% if document.collection == 'posts' %}{% assign kind = 'Post' %}{% endif %}
     {% if document.collection == 'games' %}{% assign kind = 'Game' %}{% endif %}
     {% for item in site.data.navigation %}
